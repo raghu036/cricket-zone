@@ -1,0 +1,273 @@
+I1211 11:08:21.012006      50 server.go:3342] Starting language server process with pid 6696
+I1211 11:08:21.012520      50 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1211 11:08:21.012520      50 server.go:1443] Setting GOMAXPROCS to 4
+I1211 11:08:21.018834      50 server.go:3417] Language server version: 2.39.0
+I1211 11:08:21.018834      50 server.go:1540] Language server will attempt to listen on host localhost
+I1211 11:08:21.025052      50 server.go:1555] Language server listening on random port at 64981 for HTTPS (gRPC)
+I1211 11:08:21.025609      50 server.go:1563] Language server listening on random port at 64978 for HTTP
+W1211 11:08:21.027171      76 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1211 11:08:21.066442      93 store_client.go:779] summary store: starting background reconciliation (trigger=empty_on_open)
+I1211 11:08:21.066990      93 store_client.go:808] summary store: reconcile func returned 0 records, skipping
+W1211 11:08:21.078008      96 cache.go:272] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1211 11:08:21.078008      96 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1211 11:08:21.079219      50 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1211 11:08:21.079219      50 manager.go:172] Creating trajectory store manager with proto store and SQLite store
+I1211 11:08:21.314403     174 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1211 11:08:21.314403     174 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.314403     174 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1211 11:08:21.314917     174 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.314917     174 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1211 11:08:21.314917     174 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.314917     174 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1211 11:08:21.314917     174 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1211 11:08:21.314917     174 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1211 11:08:21.314917     174 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1211 11:08:21.314917     174 manager.go:113] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] starting
+I1211 11:08:21.315947     174 manager.go:133] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] completed successfully in 125.3µs
+I1211 11:08:21.324487     174 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1211 11:08:21.324487     174 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1211 11:08:21.324487     174 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1211 11:08:21.338170      50 server.go:2812] Serving UI bundle from embedded assets
+I1211 11:08:21.338709     197 server.go:6189] Auth succeeded, refreshing features and managers
+W1211 11:08:21.339270     150 rpcs_plugin_auth.go:134] Reloading plugin MCP servers to evict prior user after UserID failed: error getting token source: You are not logged into Antigravity.
+I1211 11:08:21.339270     197 server.go:6231] State refresh took 0ms
+I1211 11:08:21.339270     197 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:08:21.339934      50 server.go:5548] Wrote hub discovery file: C:\Users\Student\.gemini\antigravity\daemon\hub_64978.json
+I1211 11:08:21.339934      50 server.go:5101] initialized server successfully in 327.5331ms
+I1211 11:08:21.340978     197 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:08:21.340978     197 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:08:21.340978     197 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:08:21.341514     197 server.go:6279] Retroactive projects migration enabled: false
+I1211 11:08:21.341514     197 projects_migration.go:567] Projects migration already started or completed, skipping
+I1211 11:08:21.342034     233 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1211 11:08:21.342034     197 profiler.go:261] Continuous pprof profiling is disabled.
+I1211 11:08:21.342034     233 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.342034     233 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1211 11:08:21.342034     233 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.342034     233 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1211 11:08:21.342034     231 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=false
+I1211 11:08:21.342600     233 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1211 11:08:21.342600     233 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1211 11:08:21.342600     233 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1211 11:08:21.342600     233 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1211 11:08:21.402195     226 reconcile_summaries.go:127] [Summaries] reconcile checked 2 conversations, restored 2, cached 0, skipped 0, dropped 0, pruned 0, cancelled false in 60ms (resident: 0 -> 0)
+I1211 11:08:21.402195     127 store_client.go:779] summary store: starting background reconciliation (trigger=startup)
+I1211 11:08:21.402704     127 store_client.go:829] summary store: reconciliation complete, synced 2 records
+W1211 11:08:39.972481     462 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1211 11:08:54.866180     506 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1211 11:09:22.493644     642 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1211 11:11:03.117072     647 cache.go:272] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1211 11:11:03.119192     637 login_telemetry.go:222] [auth-login] attempt=1 step=started
+I1211 11:11:03.121710     670 login_telemetry.go:222] [auth-login] attempt=1 step=listener_bound listener_mode=dual_stack session_mode=loopback
+I1211 11:11:03.122232     670 login_telemetry.go:222] [auth-login] attempt=1 step=browser_open_requested browser_open_result=started browser_open_via=ide_host_stdout
+I1211 11:11:09.821881     618 login_telemetry.go:310] [auth-login] attempt=1 step=callback_received ms_to_callback=6703
+I1211 11:11:10.065093     637 login_telemetry.go:331] [auth-login] attempt=1 step=code_exchanged ms_code_exchanged=6945
+I1211 11:11:11.562322     624 http_helpers.go:818] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7a958e18a6ef1326
+I1211 11:11:12.994836     708 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf18c866516cb654f
+I1211 11:11:13.098217     637 login_telemetry.go:222] [auth-login] attempt=1 step=validated ms_validated=9979
+I1211 11:11:13.098217     637 login_telemetry.go:435] [auth-login] attempt=1 done browser_open_result=started browser_open_via=ide_host_stdout last_step=validated listener_mode=dual_stack ms_code_exchanged=6945 ms_to_callback=6703 ms_total=9979 ms_validated=9979 outcome=success session_mode=loopback
+I1211 11:11:13.098217     637 server.go:6189] Auth succeeded, refreshing features and managers
+I1211 11:11:14.562121     747 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf598b28e9ab4baba
+I1211 11:11:16.010144     749 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xab2d01f0988721ba
+I1211 11:11:16.022415     637 server.go:6231] State refresh took 2918ms
+I1211 11:11:16.023152     637 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.023152     637 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.023152     637 server.go:6279] Retroactive projects migration enabled: true
+I1211 11:11:16.024646     637 projects_migration.go:567] Projects migration already started or completed, skipping
+I1211 11:11:16.025668     803 server.go:7112] [RemoteControl] Mendel flags or policy changed (remote-control-setting-enabled=false, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443", enable-desktop-remote-control-federation=false, remote-control-webrtc-mesh=false, enable-remote-control-cache=false, admin_disabled=false), re-evaluating the connection
+I1211 11:11:16.026232     803 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.026232     803 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.031772     805 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=true
+I1211 11:11:16.032330     805 auth_status_telemetry.go:82] [auth-status] rpc=get_auth_status valid=true
+I1211 11:11:16.060240     637 profiler.go:261] Continuous pprof profiling is disabled.
+I1211 11:11:16.068000     800 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1211 11:11:16.068818     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.069842     800 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:11:16.069842     800 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1211 11:11:16.070454     800 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:11:16.070454     800 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1211 11:11:16.071129     800 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:11:16.071129     800 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1211 11:11:16.071129     800 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1211 11:11:16.071904     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.071904     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.071904     800 manager.go:113] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] starting
+I1211 11:11:16.071904     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.075985     800 manager.go:133] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] completed successfully in 320.9µs
+I1211 11:11:16.079948     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.085937     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.085937     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.085937     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.090351     800 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1211 11:11:16.090351     800 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1211 11:11:16.104933     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.106445     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.106445     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.106445     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.111718     800 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1211 11:11:16.111718     800 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1211 11:11:16.111718     800 manager.go:113] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] starting
+I1211 11:11:16.119289     800 manager.go:133] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] completed successfully in 325.2µs
+I1211 11:11:16.127549     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.128223     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.128223     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.128223     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.141250     800 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1211 11:11:16.146196     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.147210     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.147210     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.147210     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.148954     800 manager.go:113] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] starting
+I1211 11:11:16.158828     800 manager.go:133] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] completed successfully in 6.7645ms
+E1211 11:11:16.159458     169 errorreport.go:282] C:\Users\Student\.gemini\config\config.json: open C:/Users/Student/.gemini/config/config.json: The process cannot access the file because it is being used by another process.
+I1211 11:11:16.164393     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.170796     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.170796     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.170796     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.170796     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.170796     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.170796     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.170796     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:11:16.173621     800 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1211 11:11:16.174131     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:11:16.178145     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:11:16.178145     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:11:16.178145     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:12:11.934625     159 server.go:6249] [RemoteControl] Subscription callback triggered.
+I1211 11:12:11.939257     159 server.go:6252] [RemoteControl] RemoteControlEnabled value: false
+I1211 11:12:11.939257     159 server.go:8223] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1211 11:12:11.939257     159 server.go:7504] [RemoteControl] Resolved proxyServerURL: ""
+I1211 11:16:22.207924    1435 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3218edd4f2f8b179
+I1211 11:16:23.240818    1468 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x837564316081a4dc
+I1211 11:17:09.207227    1757 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:8d29b757-bd63-4773-ab76-ced362a4aa38 cascade_send_latency_ms:8 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:1 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:5 saved_media_count:0 status:OK total_latency_ms:25 trajectory_id:7e275295-47da-4c3c-9b54-173a95d2c3e8 user_prompt_submit_hooks_latency_ms:10]
+I1211 11:17:10.912728    1793 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7f4cdee10b7570ff ResponseID: Xo4ba__4OtW54t4Pwt-2kAc
+I1211 11:17:12.883035    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xdd4b823bde5d42dd ResponseID: X44ba8P6H9ykqfkPqu7E2Qs
+W1211 11:17:14.039641    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:17:14.052571    2070 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:17:14.052571    2070 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:17:19.328569    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe3a42176e2edd713 ResponseID: ZY4ba5-CFr7u694P0sqHmAg
+W1211 11:17:20.524375    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:17:20.529252    2109 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:17:20.529252    2109 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:17:34.048760    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb48fec0b4f0e382d ResponseID: bI4ba8TIO9rnqfkP77q24QU
+I1211 11:17:39.342950    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x482c3f7986dde5bf ResponseID: eY4ba9n-EdW54t4Pwt-2kAc
+W1211 11:17:40.880644    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:17:40.885179    2244 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:17:40.885179    2244 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:17:46.300833    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x572dca75607f2dc4 ResponseID: f44ba9GzFJbv3LUP87zTgAs
+W1211 11:17:47.558393    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:17:47.561891    2256 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:17:47.561891    2256 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:17:55.936957    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf7a3f7f5fae56193 ResponseID: ho4ba97iD5Osg8UP_OShiQk
+W1211 11:17:56.049350    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:17:56.053335    2354 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:17:56.053335    2354 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:17:59.916840    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x34388808ee7240d7 ResponseID: jo4ba4aTINWog8UP55bXuQU
+I1211 11:18:11.680008    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4539b130bda9b249 ResponseID: k44ba7KkJKWy694P4qf4qAQ
+I1211 11:18:16.932305    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb07e98e95bac26da ResponseID: n44ba_ndGqqr694PyqqUoQ0
+I1211 11:18:25.556105    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe96e28ecdf1dab95 ResponseID: o44ba-btKaG5694Pu6quwAU
+I1211 11:18:32.035100    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x65a4a3aa2da9e95e ResponseID: rI4ba_uyBIq7g8UPi_HayA4
+W1211 11:18:35.236604    1827 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:18:35.241513    2634 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:18:35.241513    2634 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:18:50.811328    1827 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa915f933e97c563f ResponseID: v44ba9jPKbv1694PkPDe-Qo
+I1211 11:19:51.748899    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1a2480907fa29c82 ResponseID: _Y4ba7vTG42wmNMP5b7BgA8
+W1211 11:21:34.914616    2776 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:21:36.379013    3045 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x86b8beab614f1b88
+I1211 11:21:38.634262    3105 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x890ee7a224d1e04a
+I1211 11:21:41.226611    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xac5e1330a325f1eb ResponseID: a48ba_mJE52z4t4PlaHI-QU
+I1211 11:21:45.686716    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x322138b5ff951191 ResponseID: b48ba__SLMm24t4PhZOwoQs
+W1211 11:21:47.619418    2776 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:21:47.622959    3176 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:21:47.622959    3176 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:22:01.075194    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x96c3d5e3441a42cc ResponseID: f48ba4PtGfbI4t4Ps-uDkQk
+W1211 11:22:01.446862    2776 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:22:01.451179    3220 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:22:01.451179    3220 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:22:09.063541    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x58d26dd32d5174bf ResponseID: hI8ba6ukGoCi694PqZWVgQI
+I1211 11:22:22.833341    3331 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xbd88af2000bae015
+I1211 11:22:26.953884    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8f8a7fb38d7ff1ad ResponseID: mI8ba8TJN8-o694P2uavsAg
+I1211 11:23:01.806613    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2fcb484c8d21cb1b ResponseID: vI8ba5KyBIOR694P1uuk6As
+I1211 11:23:27.188262    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5363c6370ce6ffd7 ResponseID: 0Y8ba4TbH_y5694PpteW8Q0
+I1211 11:24:05.907201    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x640139bffe49a32c ResponseID: -o8ba-vlKfOh4t4P8vL9oA0
+W1211 11:25:08.540781    2776 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:25:26.117431    2776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x929de036456c9a90 ResponseID: SJAba8XeMq63g8UPhrTPkQQ
+I1211 11:25:34.776368    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5f07a34f3586c0ef ResponseID: VJAba6XjOoWl694PlpDm8AU
+W1211 11:25:36.095687    3980 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:25:36.100254    4219 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:25:36.100254    4219 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:25:49.909180    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xcf77dfda6268baa4 ResponseID: XZAba7_7J4ne694P-OyDwQQ
+I1211 11:26:09.332410    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xea2a011ac0d5d3aa ResponseID: bpAba9ODHu__4-EP4aOHoAk
+I1211 11:26:23.049249    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8b0c459048012c46 ResponseID: gJAba7XWNone694P-OyDwQQ
+W1211 11:26:23.618502    3980 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:26:23.622513    4539 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:26:23.622513    4539 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:26:34.020580    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6349b14111266e50 ResponseID: j5Aba8HVPMay4t4P6pKMAQ
+W1211 11:26:35.228235    3980 sandbox_gates.go:41] failed to read project file for outside-of-project in GetSandboxConfig: failed to read project config file C:\Users\Student\.gemini\config\projects\outside-of-project.json: open C:/Users/Student/.gemini/config/projects/outside-of-project.json: The system cannot find the file specified.
+I1211 11:26:35.231762    4575 trusted_escape.go:177] [trusted-cli-escape] escapable binaries=[]
+I1211 11:26:35.231762    4575 trusted_escape.go:179] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1211 11:26:42.107788    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xebca61e4ea3bbe17 ResponseID: mJAba9cUqcTr3g_kw9HIDw
+I1211 11:26:44.459964    4624 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe2fb30ce381e7e1d
+I1211 11:26:45.656205    3980 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1b24948323a3962a ResponseID: nJAba8vvKaOvg8UPvJvomAY
+I1211 11:27:36.575949    4776 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x87b96837ac62dca0
+I1211 11:28:23.015636    4810 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xed4e31ee8f861928
+I1211 11:32:22.439668    4966 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9803983b80bce163
+I1211 11:33:27.561625    5098 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x83cd4ec63bc988e
+I1211 11:34:22.788975    5215 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf7a0748ca523e134
+I1211 11:37:48.861226    5386 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:8d29b757-bd63-4773-ab76-ced362a4aa38 cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:1 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:17 trajectory_id:7e275295-47da-4c3c-9b54-173a95d2c3e8 user_prompt_submit_hooks_latency_ms:15]
+I1211 11:37:50.168779    5387 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xcc274d9931d7830c
+I1211 11:38:01.129385    5360 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x62720418cc247129 ResponseID: N5Mba_qpHbS4694PjLfAqQw
+I1211 11:38:09.228909    5360 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6e870d29f2b895dc ResponseID: RZMba-TGNPjA4t4PlInYkAs
+I1211 11:40:23.061957    5888 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x65b50f3584a139c1
+I1211 11:43:22.417811    5950 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xdf9b036a8836b963
+I1211 11:46:22.561265    6055 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x49aa2f0390e3d068
+I1211 11:49:22.402757    6125 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xda358fcad2c9d16e
+I1211 11:52:22.872736    6213 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xa0b1d2c6380f2507
+I1211 11:55:22.362392    6283 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xedf6a386261de88
+I1211 11:58:22.755438    6402 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x5ca24925254ed4d8
+I1211 12:01:17.362951    6514 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe9c1e30ed3f47027
+I1211 12:04:23.168702    6613 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe13377c0818ea4a
+I1211 12:06:22.365747    6674 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x53281efc9e91950d
+I1211 12:06:23.321484    6606 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x5724aba2ed9743f1
+I1211 12:12:22.176134    6882 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3ce512d04e45ace4
+I1211 12:12:23.089412    6908 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x315cfb3e6560d69f
+I1211 12:18:22.216386    6993 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x11e21caee0348787
+I1211 12:18:23.045026    7055 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x300603f108a10cf7
+I1211 12:24:22.519148    7153 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xcfb926c964fbfd46
+I1211 12:24:23.280736    7255 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x91f09aca50ae2d0d
+I1211 12:30:22.362076    7474 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3d5327c72a1ff0dd
+I1211 12:30:22.852715    7499 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xd4ba272bd5b99450
+I1211 12:35:32.299666    7870 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1d6ed1f78f2678b8
+I1211 12:36:22.407281    7934 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x8f7d03f024ec134
+I1211 12:36:23.093935    7983 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcbe9f2afe8c32076
+I1211 12:42:14.283609    8255 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x75f5faacba4deafd
+I1211 12:42:14.423904    8276 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xbc7bb90e9a7ac64a
+I1211 12:42:22.924802    8326 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6cdae703a65cf449
+I1211 12:47:22.760946    8361 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x7f069d1f01bed165
+I1211 12:48:23.036182    8452 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8c18a0c85fd2141
+I1211 12:53:22.416848    8554 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf34601d9c4c1de73
+I1211 12:54:14.059904    8504 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xa98d7404c43f0d92
+I1211 12:54:22.951416    8592 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe333d74ea7a7b533
+I1211 12:59:22.482341    8687 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x2fa67fab720517fd
+I1211 13:00:23.053151    8757 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x879fb70387208102
+I1211 13:01:23.002837    8794 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x71491bfbe4ddc58c
+I1211 13:05:22.354343    8884 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xd95d9ac9f65c60d9
+I1211 13:07:22.902245    8943 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2df2504abc491193
+I1211 13:11:22.404208    9077 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x322a59c734c4727f
+I1211 13:13:23.203187    9122 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x27b972e184d6373e
+I1211 13:17:22.403947    9194 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xf6957859c6ab1ece
+I1211 13:19:14.209465    9241 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x488dafbe8c0343d5
+I1211 13:19:22.577242    9282 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x44e0224087368867
+I1211 13:23:22.411866    9373 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x2c7b005aa881c7da
+I1211 13:25:23.103329    9445 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe56cc860d71cac5f
+I1211 13:29:21.956276    9529 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x579ef2d8969b2ea
+I1211 13:31:22.991726    9581 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xffb701f08b4852d1
+I1211 13:35:22.399508    9660 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x5bc29bc4a06db53f
+I1211 13:37:22.729291    9736 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcfab45b028cb4c0e
+I1211 13:41:22.140324    9745 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x38d694c7b03ad5b
+I1211 13:43:23.356316    9886 http_helpers.go:818] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xdd6aeb859c7f797
