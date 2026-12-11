@@ -1,0 +1,413 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Cricket Zone</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0B1D3A',
+        'brand-orange': '#F97316',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#0B1D3A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#20304E',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#9D4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#341100',
+        'light-tertiary': '#374766',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CE',
+        'light-inverse-surface': '#0B1D3A',
+        'light-inverse-on-surface': '#F7F9FB',
+        'dark-primary': '#B6C7EC',
+        'dark-on-primary': '#091B38',
+        'dark-primary-container': '#0B1D3A',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#341100',
+        'dark-secondary-container': '#9D4300',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-tertiary': '#D2A17C',
+        'dark-on-tertiary': '#2F1500',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1220',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#0B1220',
+        'dark-surface-dim': '#09101C',
+        'dark-surface-bright': '#20304E',
+        'dark-surface-container-lowest': '#080D17',
+        'dark-surface-container-low': '#121B2E',
+        'dark-surface-container': '#182338',
+        'dark-surface-container-high': '#20304E',
+        'dark-surface-container-highest': '#2A3B5C',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#2E3A52',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#374766',
+        'dark-inverse-surface': '#F7F9FB',
+        'dark-inverse-on-surface': '#0B1D3A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '900' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '900' }],
+        'display-md': ['40px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@700;800;900&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Announcement Bar -->
+    <div class="bg-brand-orange text-brand-navy py-2 px-gutter-md text-center">
+      <p class="font-label text-label-md tracking-wide" data-design-text-token="label-md">
+        FREE PAN-INDIA EXPRESS SHIPPING ON ORDERS OVER ₹2,999  |  USE CODE: PLAYBOLD15
+      </p>
+    </div>
+
+    <!-- Primary Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded bg-brand-orange text-brand-navy flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">sports_cricket</span>
+          </span>
+          <div class="flex flex-col leading-none">
+            <span class="font-headline text-headline-sm tracking-tight text-light-on-primary" data-design-text-token="headline-sm">CRICKET ZONE</span>
+            <span class="font-label text-label-sm text-light-on-primary-container hidden sm:block" data-design-text-token="label-sm">Gear Up. Play Bold.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-primary hover:text-brand-orange transition-colors py-1" data-design-text-token="label-lg">Home</a>
+          <a href="../shop/Shop.html" class="font-label text-label-lg text-light-on-primary hover:text-brand-orange transition-colors py-1" data-design-text-token="label-lg">Shop</a>
+          <a href="../home/Home.html#categories" class="font-label text-label-lg text-light-on-primary hover:text-brand-orange transition-colors py-1" data-design-text-token="label-lg">Categories</a>
+          <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-primary hover:text-brand-orange transition-colors py-1" data-design-text-token="label-lg">About</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-brand-orange border-b-2 border-brand-orange py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm sm:gap-gutter-md">
+          <a href="../cart/Cart.html#wishlist" aria-label="Wishlist" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-primary hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined" aria-hidden="true">favorite_border</span>
+          </a>
+
+          <a href="../cart/Cart.html" aria-label="Shopping Cart with 3 items" class="relative w-10 h-10 rounded-full flex items-center justify-center text-light-on-primary hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-brand-orange text-brand-navy font-label text-label-sm tabular-nums" aria-hidden="true">3</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded flex items-center justify-center text-light-on-primary hover:bg-light-primary-container">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden bg-light-primary-container border-t border-light-tertiary px-gutter-md py-gutter-md space-y-gutter-sm">
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="../home/Home.html" class="px-3 py-2 rounded font-label text-label-lg text-light-on-primary">Home</a>
+          <a href="../shop/Shop.html" class="px-3 py-2 rounded font-label text-label-lg text-light-on-primary">Shop</a>
+          <a href="../about/AboutUs.html" class="px-3 py-2 rounded font-label text-label-lg text-light-on-primary">About</a>
+          <a href="../contact/Contact.html" class="px-3 py-2 rounded font-label text-label-lg text-brand-orange bg-light-primary">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+      <!-- Header -->
+      <div class="max-w-2xl mb-gutter-xl">
+        <h1 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Get in Touch</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant mt-2" data-design-text-token="body-lg">
+          Need help picking the right bat weight, tracking an order, or placing a team academy bulk inquiry? Our gear specialists are ready to help.
+        </p>
+      </div>
+
+      <!-- Contact Form + Info Split -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-section border-b border-light-outline-variant">
+        <!-- Form -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg sm:p-gutter-xl">
+          <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-lg" data-design-text-token="headline-md">Send Us a Message</h2>
+          <form id="contact-form" class="space-y-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full Name</span>
+                <input type="text" required placeholder="e.g. Rohan Sharma" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email Address</span>
+                <input type="email" required placeholder="rohan@example.in" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary outline-none">
+              </label>
+            </div>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Subject</span>
+              <input type="text" required placeholder="e.g. Bat weight recommendation or Order #CZ-4821" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Message</span>
+              <textarea rows="4" required placeholder="Tell us how we can help..." class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary outline-none"></textarea>
+            </label>
+
+            <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-brand-orange text-brand-navy font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors">
+              <span data-design-text-token="label-lg">Send Message</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            </button>
+            <p id="contact-success" class="hidden font-label text-label-md text-success pt-1">Message received! Our Mumbai support team will reply within 4 business hours.</p>
+          </form>
+        </div>
+
+        <!-- Contact Info & Socials -->
+        <aside class="lg:col-span-5 space-y-gutter-lg">
+          <div class="bg-light-primary text-light-on-primary rounded-md p-gutter-xl space-y-gutter-lg">
+            <h2 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">Contact Information</h2>
+
+            <div class="space-y-gutter-md font-body text-body-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-orange mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-semibold text-light-on-primary">Flagship Store &amp; Pro Bat Lab</p>
+                  <p class="text-light-on-primary-container text-body-sm">Unit 14, Kamala Mills Compound, Lower Parel, Mumbai 400013</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-orange mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <p class="font-semibold text-light-on-primary">Phone Support</p>
+                  <p class="font-mono text-light-on-primary-container text-body-sm">+91 22 4890 3210</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-orange mt-0.5" aria-hidden="true">mail</span>
+                <div>
+                  <p class="font-semibold text-light-on-primary">Email</p>
+                  <p class="text-light-on-primary-container text-body-sm">support@cricketzone.in</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-orange mt-0.5" aria-hidden="true">schedule</span>
+                <div>
+                  <p class="font-semibold text-light-on-primary">Store Hours</p>
+                  <p class="text-light-on-primary-container text-body-sm">Monday – Saturday: 9:30 AM – 7:30 PM IST</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-md border-t border-light-primary-container">
+              <p class="font-label text-label-md text-light-on-primary mb-gutter-sm">Follow Cricket Zone</p>
+              <div class="flex items-center gap-gutter-sm">
+                <a href="#instagram" aria-label="Instagram" class="w-10 h-10 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-brand-orange hover:text-brand-navy transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                </a>
+                <a href="#youtube" aria-label="YouTube" class="w-10 h-10 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-brand-orange hover:text-brand-navy transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                </a>
+                <a href="#web" aria-label="Community" class="w-10 h-10 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-brand-orange hover:text-brand-navy transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="pt-section max-w-4xl">
+        <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-lg" data-design-text-token="headline-lg">Frequently Asked Questions</h2>
+        <div class="space-y-gutter-sm">
+          <details open class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-light-on-surface cursor-pointer flex items-center justify-between">
+              <span>Do English Willow bats come pre-knocked?</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
+              Yes! All Grade 1 and Players Grade English Willow bats include complimentary 8,000-stroke machine knocking, linseed oiling, and an anti-scuff sheet upon request.
+            </p>
+          </details>
+
+          <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-light-on-surface cursor-pointer flex items-center justify-between">
+              <span>How long does delivery take across India?</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
+              Metro cities (Mumbai, Delhi NCR, Bengaluru, Chennai, Kolkata, Pune) receive orders in 2–3 business days. Rest of India takes 3–5 business days with insured courier tracking.
+            </p>
+          </details>
+
+          <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-light-on-surface cursor-pointer flex items-center justify-between">
+              <span>What is your return &amp; size exchange policy?</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
+              Unused pads, gloves, helmets, and cricket shoes can be exchanged or returned within 14 days of delivery at zero pickup cost.
+            </p>
+          </details>
+
+          <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <summary class="font-title text-title-md text-light-on-surface cursor-pointer flex items-center justify-between">
+              <span>Do you offer bulk discounts for cricket academies?</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
+              Yes, registered clubs and coaching academies receive up to 22% off on leather balls, cones, stumps, and team kit bags. Use the contact form above for a custom quote.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-brand-orange text-brand-navy flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sports_cricket</span>
+            </span>
+            <span class="font-headline text-headline-sm text-light-on-primary">CRICKET ZONE</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-primary-container">Gear Up. Play Bold. Authentic match-grade cricket equipment.</p>
+        </div>
+        <div>
+          <h3 class="font-title text-title-md text-light-on-primary mb-gutter-md">Shop Gear</h3>
+          <ul class="space-y-gutter-sm font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../shop/Shop.html" class="hover:text-brand-orange">English Willow Bats</a></li>
+            <li><a href="../shop/Shop.html" class="hover:text-brand-orange">Batting Pads &amp; Gloves</a></li>
+            <li><a href="../shop/Shop.html" class="hover:text-brand-orange">Helmets &amp; Protection</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-title text-title-md text-light-on-primary mb-gutter-md">Company</h3>
+          <ul class="space-y-gutter-sm font-body text-body-sm text-light-on-primary-container">
+            <li><a href="../about/AboutUs.html" class="hover:text-brand-orange">About Cricket Zone</a></li>
+            <li><a href="../contact/Contact.html" class="hover:text-brand-orange">Contact &amp; Support</a></li>
+            <li><a href="../cart/Cart.html" class="hover:text-brand-orange">Shopping Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-title text-title-md text-light-on-primary mb-gutter-md">Support</h3>
+          <ul class="space-y-gutter-sm font-body text-body-sm text-light-on-primary-container">
+            <li>support@cricketzone.in</li>
+            <li>+91 22 4890 3210</li>
+            <li>Lower Parel, Mumbai 400013</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-light-primary-container py-gutter-md px-gutter-md text-center">
+        <p class="font-body text-body-sm text-light-on-primary-container">© 2026 Cricket Zone Sports Retail Pvt. Ltd. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    const cForm = document.getElementById('contact-form');
+    const cSuccess = document.getElementById('contact-success');
+    if (cForm && cSuccess) {
+      cForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        cSuccess.classList.remove('hidden');
+        cForm.reset();
+      });
+    }
+  </script>
+
+
+</body></html>
